@@ -22,12 +22,12 @@
     "@testing-library/user-event": "^14.6.1",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@vitejs/plugin-react": "^4.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "happy-dom": "^21.0.4",
     "jsdom": "^29.1.1",
     "tailwindcss": "^4.0.0",
     "typescript": "^7.0.2",
-    "vite": "^6.4.5",
+    "vite": "^8.4.5",
     "vitest": "^5.1.0"
   }
 }
